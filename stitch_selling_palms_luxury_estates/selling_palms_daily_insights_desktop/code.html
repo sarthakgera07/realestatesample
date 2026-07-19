@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New from the desk, daily | Southdelhipedia</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Playfair Display for headings and Lato for body -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'luxury-gold': '#b08d57',
+            'luxury-dark': '#0a192f',
+            'surface': '#fbf9fb',
+            'surface-dim': '#dbd9db',
+          },
+          fontFamily: {
+            'playfair': ['"Playfair Display"', 'serif'],
+            'lato': ['Lato', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+<style data-purpose="typography">
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: #ffffff;
+      color: #333;
+    }
+    h1, h2, h3, .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+    .accent-italic {
+      font-style: italic;
+      color: #b08d57;
+    }
+  </style>
+<style data-purpose="layout">
+    /* Vertical Contact Tab */
+    .vertical-contact-tab {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+    /* Custom spacing and hover effects */
+    .article-card {
+      transition: transform 0.3s ease;
+    }
+    .article-card:hover {
+      transform: translateY(-4px);
+    }
+  </style>
+</head>
+<body class="bg-white min-h-screen relative">
+<!-- BEGIN: Vertical Sidebar Contact -->
+<aside class="fixed left-0 top-0 h-full w-12 bg-black flex items-center justify-center z-50" data-purpose="contact-sidebar">
+<div class="vertical-contact-tab text-white font-bold tracking-widest text-sm uppercase py-8">
+      Contact
+    </div>
+</aside>
+<!-- END: Vertical Sidebar Contact -->
+<!-- BEGIN: MainContent -->
+<main class="pl-24 pr-12 py-16 max-w-7xl mx-auto">
+<!-- BEGIN: HeaderSection -->
+<header class="mb-12" data-purpose="page-header">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-10 h-px bg-luxury-gold"></div>
+<span class="uppercase tracking-[0.3em] text-xs font-bold text-luxury-gold">Southdelhipedia</span>
+<span class="bg-luxury-gold text-white text-[10px] px-2 py-0.5 rounded-full font-bold">LIVE</span>
+</div>
+<div class="flex justify-between items-end">
+<h1 class="text-5xl md:text-6xl text-luxury-dark font-normal">
+          New from the desk, <span class="accent-italic">daily</span>
+</h1>
+<a class="uppercase tracking-widest text-xs font-bold border-b border-black pb-1 hover:text-luxury-gold hover:border-luxury-gold transition-colors" href="#">
+          Visit Southdelhipedia →
+        </a>
+</div>
+</header>
+<!-- END: HeaderSection -->
+<!-- BEGIN: ArticleGrid -->
+<section class="grid grid-cols-12 gap-6" data-purpose="article-grid">
+<!-- Featured Article (Left) -->
+<article class="col-span-12 lg:col-span-7 bg-white border border-gray-100 shadow-sm flex overflow-hidden article-card" data-purpose="featured-article">
+<div class="w-1/2 relative">
+<img alt="Property in Greater Kailash I" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdaGpPcqxKOfD5DgiDYlJDRlqcyb9Fuh3_t8JDGlqU8TwwjTu9IOddxFd-5ReGDRteZ1jNpOOLJsV_00vt-5GCBv7DopLUxsF8cavT_VCxVIOFY1LM-V38SDlmcS_nIzF3R6mPjkVbrz7sGzdxCw-ZdEFhcDIYMnflVbejOyWwXOuxn_KLWJlStpXOzpInW73_4NQ-lc5HAJJ4XBTBBIOjCkVA3xT6SSHTYX22F6xo3633VOQ-khQL"/>
+<div class="absolute top-4 left-4 bg-luxury-gold/90 text-white text-[10px] px-3 py-1.5 uppercase tracking-widest font-bold">
+            Latest · Today
+          </div>
+</div>
+<div class="w-1/2 p-8 flex flex-col justify-center">
+<time class="text-[10px] uppercase tracking-widest text-luxury-gold font-bold mb-4">18 Jul 2026</time>
+<h2 class="text-2xl mb-4 leading-tight text-luxury-dark">
+            Property in Greater Kailash I: Prices, Blocks and Buying Guide
+          </h2>
+<p class="text-sm text-gray-500 leading-relaxed line-clamp-3">
+            A straight-talking guide to property in Greater Kailash I: real builder-floor prices, typical 4 BHK cost, rent, the most sought-after blocks, and local lifestyle insights for prospective buyers.
+          </p>
+<div class="mt-8 w-24 h-px bg-luxury-gold/30"></div>
+</div>
+</article>
+<!-- Smaller Articles (Right) -->
+<div class="col-span-12 lg:col-span-5 grid grid-cols-2 gap-6">
+<!-- Article Card 1 -->
+<article class="flex flex-col bg-white border border-gray-100 shadow-sm article-card" data-purpose="secondary-article">
+<div class="relative h-48">
+<img alt="Property in Neeti Bagh" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxryQaznwHxwxofofifixwsgslxbpjCVautAXEbm5P4kjAal30PKMujHKUkLZDLkVHlY1vEVQUS-4payHWQnc9TTry35_0l8dSnidbxEIxeaQVODFUdvHB64X_L5Hippt6v45rc1DnAlxgJFuhlSOGpMHcqh123jhAxmtlurHxjzdPzRzH84VGFbmcRO2J2ukVHghFUm1CPxNQHrss0m_G2zbn9wk5_e04dsre4vEiGCAe7DN3kKoM"/>
+<div class="absolute bottom-4 left-4 bg-black/60 text-white text-[10px] px-2 py-1 uppercase tracking-widest">
+              18 Jul 2026
+            </div>
+</div>
+<div class="p-6">
+<h3 class="text-lg leading-snug text-luxury-dark">
+              Property in Neeti Bagh: Prices, Blocks and Buying Guide
+            </h3>
+</div>
+</article>
+<!-- Article Card 2 -->
+<article class="flex flex-col bg-white border border-gray-100 shadow-sm article-card" data-purpose="secondary-article">
+<div class="relative h-48">
+<img alt="Property in Gulmohar Park" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuXsL9mZ2XhKGiKyY7SYwMRBgHo1HSI1QcQoKq-k_o34ZcwrFBBsujNGevzQEndxYKFAe1BSl18cTBUBcF3smUK4YS7we03bJimn3-IDwm8jsC1aAZ6RXio8LiXKGzx1VxdNn12KEfE_WOcO7HgV0uGqRpIAC12geTaCfBcOQlT2CDvgo_QRHOCdefqs2R3E4sz-GyybjzLYEyQzx6tuV6Z_NF57gYo7qdzNdP5oZ9DupQFKuHPLzM"/>
+<div class="absolute bottom-4 left-4 bg-black/60 text-white text-[10px] px-2 py-1 uppercase tracking-widest">
+              18 Jul 2026
+            </div>
+</div>
+<div class="p-6">
+<h3 class="text-lg leading-snug text-luxury-dark">
+              Property in Gulmohar Park: Blocks and Buying Guide
+            </h3>
+</div>
+</article>
+</div>
+</section>
+<!-- END: ArticleGrid -->
+<!-- Decorative Bottom Line -->
+<div class="mt-12 w-full max-w-md h-0.5 bg-luxury-gold/20"></div>
+</main>
+<!-- END: MainContent -->
+</body></html>

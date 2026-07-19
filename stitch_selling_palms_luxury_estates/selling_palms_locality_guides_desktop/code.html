@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Selling Palms - South Delhi Locality Guides</title>
+<!-- Fonts: Playfair Display for Serifs, Inter for UI/Body -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#1a202c', // Deep Navy for backgrounds/text
+              gold: '#b4975a', // Signature Gold accent
+              cream: '#fbf9f3', // Surface background
+              offwhite: '#f5f3f5',
+            }
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    .italic-gold {
+      font-style: italic;
+      color: #b4975a;
+    }
+    .vertical-text {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      transform: rotate(180deg);
+    }
+  </style>
+<style data-purpose="layout-adjustments">
+    /* Custom scrollbar for horizontal sections if needed */
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* Fixed contact button position */
+    .contact-tab {
+      position: fixed;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 50;
+    }
+  </style>
+</head>
+<body class="bg-brand-cream font-sans text-brand-navy">
+<!-- BEGIN: Contact Sidebar -->
+<div class="contact-tab bg-black text-white p-4 flex items-center justify-center cursor-pointer hover:bg-brand-navy transition-colors" data-purpose="sidebar-cta">
+<span class="vertical-text uppercase tracking-[0.2em] text-xs font-medium py-4">Contact</span>
+</div>
+<!-- END: Contact Sidebar -->
+<!-- BEGIN: Main Container -->
+<main class="max-w-[1440px] mx-auto px-12 lg:px-24 py-16 min-h-screen relative">
+<!-- BEGIN: Header Section -->
+<header class="mb-12" data-purpose="page-header">
+<div class="flex items-center gap-4 mb-4">
+<div class="flex items-center">
+<span class="w-8 h-[1px] bg-brand-gold inline-block mr-3"></span>
+<span class="text-[10px] uppercase tracking-[0.3em] font-medium text-brand-gold">Locality Guides</span>
+</div>
+<span class="bg-brand-gold text-white text-[9px] font-bold px-2 py-0.5 rounded-full tracking-wider">LIVE</span>
+</div>
+<div class="flex justify-between items-end">
+<h1 class="text-5xl lg:text-6xl font-serif leading-tight">
+          South Delhi, <span class="italic-gold">colony by colony</span>
+</h1>
+<a class="text-[10px] font-bold uppercase tracking-[0.2em] border-b border-brand-navy pb-1 mb-2 hover:text-brand-gold hover:border-brand-gold transition-all" data-purpose="view-all-link" href="#">
+          All Guides →
+        </a>
+</div>
+</header>
+<!-- END: Header Section -->
+<!-- BEGIN: Locality Grid Section -->
+<section class="grid grid-cols-12 gap-6" data-purpose="guide-grid">
+<!-- Feature Card: GK I -->
+<article class="col-span-12 lg:col-span-7 flex flex-col md:flex-row bg-brand-navy text-white overflow-hidden group cursor-pointer h-[400px]" data-purpose="featured-guide">
+<!-- Image Container -->
+<div class="w-full md:w-1/2 relative overflow-hidden">
+<img alt="Greater Kailash I Exterior" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqrE8QZ8HsJvoyoiKRdI3K6sR_AL546ivYBT5YZu04btEJQ7bOt1dz-YEievAMierT0m-rUy3PCQLjixdwkLvXLFwc97PxCpN2gynJbJTkV3TL7YLhhnMRQvX0ICIpnAC7hUpFtU7SsIFNXJjD8IOlzj5lsVsMLK9XaIXXWArKYIbpBz577pw_VdFTMqBm-el6g5xjtZ2hDws6RqMp6SeWKlPNm1dNKvkIzO6Z5RrRt_es_NWSZPOh"/>
+<div class="absolute top-0 left-0 bg-brand-gold text-white text-[10px] font-bold px-4 py-2 uppercase tracking-widest">
+            Latest • Today
+          </div>
+</div>
+<!-- Content Container -->
+<div class="w-full md:w-1/2 p-8 flex flex-col justify-center">
+<span class="text-xs font-light tracking-widest opacity-60 mb-4 italic">18 JUL 2026</span>
+<h2 class="text-2xl font-serif leading-snug mb-4 group-hover:text-brand-gold transition-colors">
+            Property in Greater Kailash I: Prices, Blocks and Buying Guide
+          </h2>
+<p class="text-sm font-light leading-relaxed opacity-70 line-clamp-3">
+            A straight-talking guide to property in Greater Kailash I: real builder-floor prices, typical 4 BHK cost, rent, the layout of the blocks, and market trends.
+          </p>
+</div>
+</article>
+<!-- Standard Card: Neeti Bagh -->
+<article class="col-span-12 md:col-span-6 lg:col-span-2.5 flex flex-col bg-brand-navy text-white overflow-hidden group cursor-pointer" data-purpose="guide-card-2">
+<div class="h-64 relative overflow-hidden">
+<img alt="Neeti Bagh Property" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzYp7sCJ2fIgv0_PU9WT9CamQANzD3QiCxOsxIyIJKQEVCJAEesw0_i2ImG-shmyyphE6EuDidlvML2MgdQKwVYzLVyhd7SzC92lI4F4935_QgH7zVdrBiVsoa9IPTgcPj5YywbcYzDr0DFYz-ceN2UybyKGrb9p-t4w2bE5m-7SatEUyvpF6tfCfnWH81UsmkoHULxATrh34eNneI8QQzBJ92xGlUtDo-TF7YhgCie9SIpqyrhT8q"/>
+<div class="absolute bottom-4 left-4 bg-black/40 backdrop-blur-sm px-2 py-1">
+<span class="text-[9px] font-light tracking-widest text-brand-gold italic">18 JUL 2026</span>
+</div>
+</div>
+<div class="p-6 flex-grow">
+<h3 class="text-lg font-serif leading-tight group-hover:text-brand-gold transition-colors">
+            Property in Neeti Bagh: Prices, Blocks and Buying Guide
+          </h3>
+</div>
+</article>
+<!-- Standard Card: Gulmohar Park -->
+<article class="col-span-12 md:col-span-6 lg:col-span-2.5 flex flex-col bg-brand-navy text-white overflow-hidden group cursor-pointer" data-purpose="guide-card-3">
+<div class="h-64 relative overflow-hidden">
+<img alt="Gulmohar Park Property" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5k9Wz_OVA2l13sux1c7vuWxY_DcxbN8K6NHEi2mKQu-vvSwj4Q8DLJlGnz6Lnl9UnrLEJ3jho-oLBaWdWnYXiDcnqKbpVN1xQ95VjnDfcGyOaNS9CQ4hG6Xj5SPchn_2cgVrpsmAExyvxQ-n2OLars7EcESW5NOGEKp8_vIdp0SFost9VOqvv5n0doijrgBgMcjL0zS80H54hJbKRAQFGh5M_HpLAliJO1PAt_xoz9HViPZ3OZFo3"/>
+<div class="absolute bottom-4 left-4 bg-black/40 backdrop-blur-sm px-2 py-1">
+<span class="text-[9px] font-light tracking-widest text-brand-gold italic">18 JUL 2026</span>
+</div>
+</div>
+<div class="p-6 flex-grow">
+<h3 class="text-lg font-serif leading-tight group-hover:text-brand-gold transition-colors">
+            Property in Gulmohar Park: Prices, Blocks and Buying Guide
+          </h3>
+</div>
+</article>
+</section>
+<!-- END: Locality Grid Section -->
+<!-- Decorative Bottom Line -->
+<div class="mt-16 w-1/3 h-[1px] bg-brand-gold opacity-50"></div>
+</main>
+<!-- END: Main Container -->
+</body></html>

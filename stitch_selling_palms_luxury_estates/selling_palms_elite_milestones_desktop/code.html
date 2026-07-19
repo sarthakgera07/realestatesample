@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Selling Palms - Milestones</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Playfair Display for that Luxury Estate feel -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'luxury-gold': '#b08d57',
+            'luxury-dark': '#0a0a0a',
+            'luxury-offwhite': '#fbf9fb',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+          },
+        },
+      },
+    }
+  </script>
+<style data-purpose="custom-typography">
+    .stat-number {
+      font-size: 5rem;
+      line-height: 1;
+    }
+    .stat-label {
+      letter-spacing: 0.15em;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+    }
+    .ticker-item {
+      letter-spacing: 0.1em;
+      font-size: 0.7rem;
+    }
+  </style>
+<style data-purpose="animations">
+    /* Simple scrolling ticker animation */
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-content {
+      display: flex;
+      width: max-content;
+      animation: scroll 40s linear infinite;
+    }
+    .ticker-content:hover {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="bg-luxury-offwhite font-serif antialiased overflow-x-hidden">
+<!-- BEGIN: MainSectionContainer -->
+<main class="relative min-h-screen flex flex-col">
+<!-- BEGIN: TopUtilityBar -->
+<section class="bg-luxury-dark text-luxury-gold py-3 border-b border-luxury-gold/20 overflow-hidden" data-purpose="location-ticker">
+<div class="ticker-content flex items-center space-x-12 uppercase font-serif font-medium">
+<!-- Ticker items repeated for seamless loop -->
+<span class="ticker-item">Safdarjung Enclave</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Chattarpur Farms</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Greater Kailash</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Defence Colony</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Vasant Vihar</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Panchsheel Park</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">C.R. Park</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Hauz Khas</span>
+<!-- Duplicated items for loop -->
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Safdarjung Enclave</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Chattarpur Farms</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Greater Kailash</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Defence Colony</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Vasant Vihar</span>
+<span class="ticker-item text-white">✦</span>
+<span class="ticker-item">Panchsheel Park</span>
+</div>
+</section>
+<!-- END: TopUtilityBar -->
+<!-- BEGIN: ContentWrapper -->
+<div class="flex-grow flex relative">
+<!-- BEGIN: VerticalContactTab -->
+<!-- Fixed-style side tab as seen in reference -->
+<aside class="absolute left-0 top-0 h-full w-12 bg-black flex items-center justify-center z-10" data-purpose="contact-tab">
+<div class="rotate-[-90deg] whitespace-nowrap text-white uppercase tracking-[0.3em] font-medium text-sm flex items-center">
+          Contact
+        </div>
+</aside>
+<!-- END: VerticalContactTab -->
+<!-- BEGIN: MilestonesGrid -->
+<section class="flex-grow flex items-center justify-center py-24 px-16" data-purpose="milestones">
+<div class="container mx-auto grid grid-cols-1 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-gray-200">
+<!-- Column 1: Founding Year -->
+<div class="flex flex-col items-center justify-center p-8 text-center" data-purpose="milestone-item">
+<h2 class="stat-number text-luxury-dark font-medium mb-4">1984</h2>
+<p class="stat-label text-gray-500">Second-Generation Firm</p>
+</div>
+<!-- Column 2: Families Served -->
+<div class="flex flex-col items-center justify-center p-8 text-center" data-purpose="milestone-item">
+<h2 class="stat-number text-luxury-dark font-medium mb-4">500<span class="text-3xl align-top mt-2">+</span></h2>
+<p class="stat-label text-gray-500">Families Served</p>
+</div>
+<!-- Column 3: Disputed Deals -->
+<div class="flex flex-col items-center justify-center p-8 text-center" data-purpose="milestone-item">
+<!-- Reference image highlights the '0' in gold/different shade -->
+<h2 class="stat-number text-luxury-gold font-medium mb-4">0</h2>
+<p class="stat-label text-gray-500">Disputed Deals — Ever</p>
+</div>
+<!-- Column 4: Community Strength -->
+<div class="flex flex-col items-center justify-center p-8 text-center" data-purpose="milestone-item">
+<h2 class="stat-number text-luxury-dark font-medium mb-4">390K<span class="text-3xl align-top mt-2">+</span></h2>
+<p class="stat-label text-gray-500">Community on IG &amp; Youtube</p>
+</div>
+</div>
+</section>
+<!-- END: MilestonesGrid -->
+</div>
+<!-- END: ContentWrapper -->
+<!-- BEGIN: FooterBorderDecoration -->
+<!-- Decorative bottom line matching the reference aesthetic -->
+<div class="w-full h-px bg-gray-200"></div>
+<!-- END: FooterBorderDecoration -->
+</main>
+<!-- END: MainSectionContainer -->
+</body></html>

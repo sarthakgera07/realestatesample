@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Selling Palms - Premium Real Estate</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Playfair Display for Serif, Inter for Sans-Serif -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'luxury-gold': '#a68238',
+            'luxury-dark': '#0a0a0a',
+            'luxury-surface': '#fbf9fb',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-layout">/* Vertical Contact Tab styling */
+.vertical-tab {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg)
+    }
+/* Background Overlay for Hero */
+.hero-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuAPrvLw-sGynUm9sUMNoP6-YWjnXEeqoAdmtr-X1tbOqB3actjcJz8X_A4Ml7WAMZLVpuPMS_F51DWFNCk7Ggx_8qQTZwubnsWENu1yoC0SYiIGiA_FCwgTbN4aovkHl1IbXcbqwTS9rJyWRpBmf8X5PVOPpiKQFYI3rzy1hRnq_ge1-YYScpVIig74E1CclDCdmAW4bU58Fqt4MaZ5wxdzWx9TaNtjNbL-4uNHW80j8tJmoYAjipyi);
+    background-size: cover;
+    background-position: center
+    }
+/* Input focus resets */
+input:focus {
+    outline: none;
+    box-shadow: none !important
+    }</style>
+</head>
+<body class="bg-luxury-dark font-sans text-white">
+<!-- BEGIN: TopUtilityBar -->
+<div class="bg-luxury-dark/90 border-b border-white/10 py-2 px-6 lg:px-12 flex justify-between items-center text-xs tracking-widest" data-purpose="utility-bar">
+<div class="flex items-center space-x-6">
+<a class="hover:text-luxury-gold transition-colors" href="#">FB</a>
+<a class="hover:text-luxury-gold transition-colors" href="#">INSTA</a>
+<a class="hover:text-luxury-gold transition-colors" href="#">LI</a>
+</div>
+<div class="flex items-center space-x-8">
+<a class="flex items-center hover:text-luxury-gold transition-colors" href="#">
+<span class="mr-2">POST REQUIREMENT</span>
+</a>
+<a class="flex items-center hover:text-luxury-gold transition-colors" href="#">
+<span class="mr-2">CONTACT US</span>
+</a>
+</div>
+</div>
+<!-- END: TopUtilityBar -->
+<!-- BEGIN: MainHeader -->
+<header class="sticky top-0 z-50 bg-luxury-dark/80 backdrop-blur-md border-b border-white/5" data-purpose="navigation-header">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<!-- Brand Logo -->
+<div class="text-2xl font-serif tracking-tighter" data-purpose="brand-logo">
+<span class="font-bold">SELLING</span> <span class="italic text-luxury-gold">PALMS</span>
+</div>
+<!-- Navigation Links -->
+<nav class="hidden lg:flex space-x-8 text-[11px] font-semibold tracking-[0.2em]" data-purpose="main-nav">
+<a class="hover:text-luxury-gold transition-colors" href="#">ABOUT US</a>
+<a class="hover:text-luxury-gold transition-colors" href="#">PROPERTIES</a>
+<a class="hover:text-luxury-gold transition-colors" href="#">SERVICES</a>
+<a class="hover:text-luxury-gold transition-colors" href="#">LOCATIONS</a>
+<a class="hover:text-luxury-gold transition-colors" href="#">CAREER</a>
+<a class="hover:text-luxury-gold transition-colors" href="#">CONTACT US</a>
+</nav>
+<!-- Call to Action -->
+<div class="flex items-center">
+<button class="bg-luxury-gold hover:bg-yellow-700 text-white px-5 py-2.5 rounded-sm text-xs font-bold tracking-wider transition-all">
+          CALL +91 99990 04511
+        </button>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: HeroSection -->
+<main class="relative min-h-[85vh] flex flex-col items-center justify-center text-center px-4 hero-bg">
+<!-- Left Floating Contact Tab -->
+<div class="fixed left-0 top-1/2 -translate-y-1/2 z-40">
+<div class="vertical-tab bg-white/10 backdrop-blur-md border border-white/20 text-white px-2 py-6 text-[10px] tracking-[0.3em] font-bold uppercase cursor-pointer hover:bg-luxury-gold transition-colors">
+        CONTACT
+      </div>
+</div>
+<!-- Hero Content -->
+<div class="max-w-4xl mx-auto mb-12" data-purpose="hero-text-content">
+<h1 class="text-5xl lg:text-7xl font-serif mb-6 leading-tight">
+        Welcome To <br/>
+<span class="text-luxury-gold italic">Selling Palms</span>
+</h1>
+<p class="text-lg lg:text-xl font-light text-gray-200 tracking-wide">
+        We can make the Home buying process Seamless and Stress-Free.
+      </p>
+</div>
+<!-- Search and Filters Container -->
+<div class="w-full max-w-5xl mx-auto px-4" data-purpose="search-container">
+<!-- Main Search Bar -->
+<div class="bg-white rounded-md flex items-center p-1.5 shadow-2xl mb-8">
+<div class="flex-grow flex items-center px-4">
+<svg class="w-5 h-5 text-gray-400 mr-3" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<input class="w-full border-none focus:ring-0 text-luxury-dark text-sm placeholder-gray-400 py-3" placeholder="Search by: Project Name/ Property Name/ Location" type="text"/>
+</div>
+<button class="bg-luxury-gold hover:bg-yellow-700 text-white p-3.5 rounded-sm transition-colors">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+<!-- Quick Filter Tabs -->
+<div class="flex flex-wrap justify-center gap-3" data-purpose="filter-tabs">
+<button class="bg-luxury-gold text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-wider hover:bg-yellow-700 transition-colors">APARTMENT</button>
+<button class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-wider transition-colors">VILLA</button>
+<button class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-wider transition-colors">PLOTS</button>
+<button class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-wider transition-colors">UP COMING</button>
+<button class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-wider transition-colors">NEW LAUNCH</button>
+<button class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-wider transition-colors">UNDER CONSTRUCTION</button>
+<button class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-wider transition-colors">READY TO MOVE</button>
+</div>
+</div>
+<!-- Sub-footer Info -->
+<div class="mt-16 text-[10px] tracking-[0.2em] text-gray-400 uppercase">
+      Owners: <a class="text-luxury-gold border-b border-luxury-gold/30 hover:border-luxury-gold transition-colors mx-1" href="#">Submit your property</a> for a discreet, verified listing
+    </div>
+</main>
+<!-- END: HeroSection -->
+<!-- BEGIN: CallToActionSection -->
+<!-- Recreating the specific banner from the reference image 43 -->
+<section class="bg-luxury-dark py-20 px-6 border-t border-white/5 relative overflow-hidden" data-purpose="cta-banner">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-12 bg-luxury-gold/50"></div>
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="text-4xl lg:text-5xl font-serif mb-8 tracking-tight">
+        Looking to buy or sell <span class="text-luxury-gold italic">in South Delhi?</span>
+</h2>
+<p class="text-gray-400 font-light max-w-lg mx-auto mb-10 leading-relaxed text-sm lg:text-base">
+        One conversation is usually enough to know where you stand — on price, paperwork and timing.
+      </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto bg-luxury-gold hover:bg-yellow-700 text-white px-8 py-4 text-xs font-bold tracking-[0.2em] transition-all">
+          CALL +91 99990 04511
+        </button>
+<button class="w-full sm:w-auto border border-luxury-gold text-luxury-gold hover:bg-luxury-gold/10 px-8 py-4 text-xs font-bold tracking-[0.2em] transition-all">
+          WHATSAPP US
+        </button>
+</div>
+<div class="mt-12 text-[9px] tracking-[0.3em] text-gray-500 uppercase">
+        Owners: <span class="text-luxury-gold">Submit your property</span> for a <br/> discreet, verified listing
+      </div>
+</div>
+</section>
+<!-- END: CallToActionSection -->
+</body></html>

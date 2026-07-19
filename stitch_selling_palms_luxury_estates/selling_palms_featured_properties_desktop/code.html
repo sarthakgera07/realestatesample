@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Featured Properties | SELLING PALMS</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#76849f",
+                        "surface-container": "#efedef",
+                        "surface-container-low": "#f5f3f5",
+                        "primary-fixed-dim": "#b9c7e4",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#44474d",
+                        "surface": "#fbf9fb",
+                        "on-primary-fixed-variant": "#39475f",
+                        "surface-variant": "#e4e2e4",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#e9c176",
+                        "secondary": "#775a19",
+                        "gold-accent": "#c09641",
+                        "on-tertiary-fixed-variant": "#23501e",
+                        "surface-container-high": "#eae7ea",
+                        "inverse-primary": "#b9c7e4",
+                        "tertiary-container": "#002201",
+                        "surface-container-highest": "#e4e2e4",
+                        "secondary-fixed": "#ffdea5",
+                        "primary-fixed": "#d6e3ff",
+                        "outline": "#75777e",
+                        "inverse-on-surface": "#f2f0f2",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#fbf9fb",
+                        "secondary-container": "#fed488",
+                        "inverse-surface": "#303032",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#515f78",
+                        "on-secondary-fixed": "#261900",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#0d1c32",
+                        "on-secondary-container": "#785a1a",
+                        "on-primary-fixed": "#0d1c32",
+                        "on-surface": "#1b1b1d",
+                        "background": "#fbf9fb",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "tertiary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#002201",
+                        "tertiary-fixed-dim": "#a1d494",
+                        "on-background": "#1b1b1d",
+                        "tertiary-fixed": "#bcf0ae",
+                        "on-tertiary-container": "#609056",
+                        "surface-dim": "#dbd9db",
+                        "primary": "#000000",
+                        "outline-variant": "#c5c6cd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-padding-desktop": "120px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "section-padding-mobile": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .luxury-gradient-overlay {
+            background: linear-gradient(to bottom, transparent 60%, rgba(0,0,0,0.4) 100%);
+        }
+        .sidebar-contact {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary/30">
+<!-- Top AppBar (from Shared Components) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-gutter py-4">
+<div class="flex items-center gap-4">
+<button class="active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-primary text-2xl">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-semibold text-secondary tracking-[0.2em] uppercase">SELLING PALMS</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest" href="#">EXCLUSIVE ESTATES</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 uppercase tracking-widest" href="#">PRIVATE COLLECTION</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 uppercase tracking-widest" href="#">MARKET INSIGHTS</a>
+<a class="bg-primary text-on-primary px-6 py-3 font-label-md text-label-md uppercase tracking-widest border-b-2 border-transparent hover:border-secondary transition-all" href="#">BOOK A PRIVATE TOUR</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-2xl">account_circle</span>
+</div>
+</header>
+<!-- Sidebar Contact Tab -->
+<div class="fixed left-0 top-1/2 -translate-y-1/2 z-40">
+<div class="sidebar-contact bg-primary text-on-primary px-2 py-8 font-label-md text-label-md uppercase tracking-[0.3em] cursor-pointer hover:bg-secondary transition-colors duration-300">
+            CONTACT AGENT
+        </div>
+</div>
+<main class="pt-32 pb-section-padding-desktop container mx-auto px-gutter max-w-container-max">
+<!-- Hero Section -->
+<section class="mb-16">
+<h2 class="font-display-lg text-display-lg text-primary mb-4">Largest Collection of South Delhi Real Estate</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">Discover the pinnacle of architectural excellence. Our curated portfolio features the most exclusive residences across Vasant Vihar, Chanakyapuri, and Greater Kailash.</p>
+</section>
+<!-- Main Property Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+<!-- Property Card 1 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden">
+<div class="aspect-[16/9] overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sprawling ultra-modern villa in South Delhi featuring floor-to-ceiling glass walls, sleek architectural lines, and a manicured tropical garden. The sunset lighting casts long, warm shadows over the limestone terrace, creating an atmosphere of sophisticated coastal luxury. The aesthetic is high-end and minimalist, emphasizing open-concept living and premium natural materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyH0P_585YzRzYadufokHMvOkylwHsxZUw5YTMDEk4MtZ3ZgqGBb9tj-uEX8e3M1_C9vAPahMDDbjS4vir0p3CeQMkmF03QUWKjx6jy80i0LfrX1HMY53TyTqw_ArGjYY-qxwNbljvVD9hvsxJAoMgvLNn46Z2EfqrRu8KhBa7EgwpAZBH8x-uUNDozWNdS1AEhZfWyRIQ8b03eVmLq6rxJoXozi9xQqM1Ij0GFVKf2o0gVX4MDPyM"/>
+<div class="absolute top-4 right-4 bg-gold-accent text-white px-4 py-2 font-label-md text-label-md tracking-widest uppercase">32.00Cr - Builder Floor</div>
+</div>
+<div class="p-8 border-x border-b border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">1,200 Sq. Yard Builder Floor in Greater Kailash 2</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">A masterfully crafted 5 BHK second-floor builder floor featuring bespoke Italian marble, high ceilings, and integrated smart home automation in the heart of South Delhi.</p>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 py-6 border-y border-outline-variant/20 mb-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">square_foot</span>
+<span class="font-label-md text-label-md text-on-surface-variant">5800 SQ FT</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">bed</span>
+<span class="font-label-md text-label-md text-on-surface-variant">5 BEDS</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">bathtub</span>
+<span class="font-label-md text-label-md text-on-surface-variant">6 BATHS</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">directions_car</span>
+<span class="font-label-md text-label-md text-on-surface-variant">4 GARAGES</span>
+</div>
+</div>
+<a class="flex items-center gap-2 font-label-md text-label-md text-secondary hover:translate-x-2 transition-transform uppercase tracking-widest" href="#">
+                        More Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden">
+<div class="aspect-[16/9] overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An expansive penthouse interior in Vasant Vihar with a double-height ceiling and a statement crystal chandelier hanging over a designer living room. The large windows overlook the lush green canopy of South Delhi under a soft, overcast sky. The interior styling is refined, featuring light beige textiles and minimalist furniture, evoking a sense of calm confidence and elite lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZxK8axSUqeAjX0duuc4Otn3Lw6d3hNFpBPQckZz8H816tP_KFvyIqTcrQZ-wbBovhld9PSRaQPbE5r_nAQXj5s_LDBYS3ah2gkBI5kWQQ3qxjHZkRBQgwsgU8JzdQL0_JtC6OD6H1NNY3WnUyg5dPvo8JYIvep1Z_dI-6ICL0Wa_3RPkKGc_kRy-HCAda7RZdLmqrJbYti80Wu1n0qW1uGZaK_EA-TnGJYh6S1RTC46XMp-6-lIAX"/>
+<div class="absolute top-4 right-4 bg-gold-accent text-white px-4 py-2 font-label-md text-label-md tracking-widest uppercase">36.00Cr - Penthouse</div>
+</div>
+<div class="p-8 border-x border-b border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">6,000 Sq. Ft Penthouse with Private Terrace | 5 BHK</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">A rare top-floor residence offering panoramic views of the city's green belt, complete with a landscaped private terrace and outdoor plunge pool.</p>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 py-6 border-y border-outline-variant/20 mb-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">square_foot</span>
+<span class="font-label-md text-label-md text-on-surface-variant">6000 SQ FT</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">bed</span>
+<span class="font-label-md text-label-md text-on-surface-variant">5 BEDS</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">bathtub</span>
+<span class="font-label-md text-label-md text-on-surface-variant">6 BATHS</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-accent">directions_car</span>
+<span class="font-label-md text-label-md text-on-surface-variant">6 GARAGES</span>
+</div>
+</div>
+<a class="flex items-center gap-2 font-label-md text-label-md text-secondary hover:translate-x-2 transition-transform uppercase tracking-widest" href="#">
+                        More Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Pagination -->
+<div class="flex justify-center items-center gap-2 mb-24">
+<button class="w-12 h-12 flex items-center justify-center bg-gold-accent text-white font-label-md text-label-md">1</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant/30 text-on-surface-variant hover:bg-surface-container transition-colors font-label-md text-label-md">2</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant/30 text-on-surface-variant hover:bg-surface-container transition-colors font-label-md text-label-md">3</button>
+<button class="px-6 h-12 flex items-center justify-center bg-surface-container-low text-secondary font-label-md text-label-md tracking-widest uppercase hover:bg-surface-container transition-colors">Next <span class="material-symbols-outlined ml-2 text-sm">chevron_right</span></button>
+</div>
+<!-- Featured Properties Carousel Section -->
+<section class="border-t border-outline-variant/20 pt-24">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Featured Properties</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Equipped with endless luxury features such as Private Lift, Separate Driveway, and Concierge Services.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-secondary hover:text-secondary transition-all">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-secondary hover:text-secondary transition-all">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Carousel Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden mb-4 border border-outline-variant/10">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A lush rooftop garden penthouse in Vasant Vihar at twilight, with ambient warm lighting illuminating a stone kitchen island and comfortable outdoor seating. The city lights of South Delhi sparkle in the background under a deep indigo sky. The scene is intimate and luxurious, emphasizing the indoor-outdoor transition of premium real estate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvdnJ2gZ1jiM7pMKa-rE8OpxeVbdxm3gnBWn6a8FOgI0csJPCPAHW-UUhdKiguZedZd0ipvaPaU4xxRoSZC5JAqEM1iYsQs65roGXCdMqf13476T9fE59fbgeeqZU4sT5LRaukvbhvOS3OpaTKGRAqQca6n6LrOxwGtkP9wFj1SBFSYqaxDNIv9f02_2qae1U11iaxKugefFN5agwIBqEaKicLJ2KkrH7sOLOtHTnH9XrJXA8zwI-o"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-label-md text-[13px] text-primary uppercase tracking-tight leading-tight">1050 Sq. Yard Penthouse For Sale in Vasant Vihar</h4>
+<p class="font-body-md text-[13px] text-on-surface-variant/70 line-clamp-2">Top floor with private terrace and expansive garden views...</p>
+<div class="inline-block bg-gold-accent/10 text-gold-accent px-3 py-1 font-label-md text-[11px] tracking-widest uppercase">55.00Cr</div>
+</div>
+</div>
+<!-- Carousel Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden mb-4 border border-outline-variant/10">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A modern exterior corridor of a luxury apartment building in Chanakyapuri featuring travertine marble walls and integrated warm LED strip lighting. The clean architectural lines create a rhythmic pattern of light and shadow. The image captures the essence of a sophisticated residential entry, blending security with high-end architectural design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt4RTUwQjTTMX_KelYgIjHcbHaWgz2K0lmd57X6TWXTRzs4V02x5rL4Uy-q-AwgsayDQuIPRFgJ1O7K6KFh5E6LEvTz-r4vpD-iGLSTm7OXCnsrnDu7sPZ-8JmAzYqpuZ_q43OBcMg7MWZ7B83-TuTLfh6NN6fEBKv3T9veMHk0vePnN7SwHy_cmJS1zhcduWIBiCd_eK_S78N_2DR4SbWE-vmd2St-cNuLy_gje7v6rWfu2hkT2UJ"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-label-md text-[13px] text-primary uppercase tracking-tight leading-tight">810 Sq. Yard Builder Floor in Chanakyapuri</h4>
+<p class="font-body-md text-[13px] text-on-surface-variant/70 line-clamp-2">Prime location, Malcha Marg. 4 BHK with premium finishes...</p>
+<div class="inline-block bg-gold-accent/10 text-gold-accent px-3 py-1 font-label-md text-[11px] tracking-widest uppercase">50.00Cr</div>
+</div>
+</div>
+<!-- Carousel Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden mb-4 border border-outline-variant/10">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A serene private balcony view in Chanakyapuri overlooking a historic park with mature trees. The balcony features glass railings and light oak wood flooring, creating a seamless connection to the nature outside. The morning light is soft and hazy, emphasizing the peaceful and exclusive nature of the neighborhood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjh1gqTEmLG-0iehsQUPExaS0uwL9dD2zh4VecfGzhQ25IcoNxuNRedOVVKl0cUhxoYXut79Jw5IqkF6Zpcysiws7gGS1Xe8yRw2XBEtFbZPLxBUOu9iL4FJQqJCBrTvNHUgkC4Hi3gRyfqJ8IKWxawCxC2SI-D0lNA2fwG4ANSJikMfDE54TEPMWjjYjeenaCZ8M9hfvgYLcvP4SZtYl3l-IjhwvrOLXzW5FV_8V7u2T1BBYDZYPf"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-label-md text-[13px] text-primary uppercase tracking-tight leading-tight">810 Sq. Yard Penthouse For Sale in Malcha Marg</h4>
+<p class="font-body-md text-[13px] text-on-surface-variant/70 line-clamp-2">Exclusive top floor residence with elevator access and greenery...</p>
+<div class="inline-block bg-gold-accent/10 text-gold-accent px-3 py-1 font-label-md text-[11px] tracking-widest uppercase">55.00Cr</div>
+</div>
+</div>
+<!-- Carousel Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden mb-4 border border-outline-variant/10">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A modern architectural duplex stairs in a South Delhi home, featuring floating oak wood steps and a minimalist black steel banister. The surrounding walls are pristine white, and a large skylight above floods the space with natural daylight. The design is contemporary and airy, highlighting the structural beauty and premium craftsmanship of the estate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyEN9xrvDWEPnCg4YadTRM_X9WKArEjKGtPLr_zK5uI94irviixc7s8Dky7_Pr0COZSSUeUWlUtUwNwMcnuwstyKT3IQpvBCOwbHGUv1R3emuPP5dDRLCkrMsdh0sWjUNwVWaXTl_m1ndFsFwX_xtH8Vi79tDy065fNapdx86jPmdR76YwiSsFX145AM-_dKfHkP4Q68Xds93iAZTQ9gutVv8wAM2-8zsrBtuKYsgXM5q-JcUUCzIR"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-label-md text-[13px] text-primary uppercase tracking-tight leading-tight">Ground Duplex for Sale in Chanakyapuri</h4>
+<p class="font-body-md text-[13px] text-on-surface-variant/70 line-clamp-2">7,000 sq ft basement + ground duplex with double height living area...</p>
+<div class="inline-block bg-gold-accent/10 text-gold-accent px-3 py-1 font-label-md text-[11px] tracking-widest uppercase">60.00Cr</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-surface py-24 px-gutter">
+<div class="container mx-auto max-w-container-max grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-2">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-6">SELLING PALMS</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-8">Specializing in the acquisition and sale of South Delhi's most prestigious real estate. Our legacy is built on trust, discretion, and architectural appreciation.</p>
+<div class="flex gap-6">
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant/30 hover:border-secondary transition-colors" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant/30 hover:border-secondary transition-colors" href="#"><span class="material-symbols-outlined text-sm">mail</span></a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant/30 hover:border-secondary transition-colors" href="#"><span class="material-symbols-outlined text-sm">call</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary mb-6">EXPLORE</h4>
+<ul class="space-y-4 font-body-md text-on-surface-variant">
+<li><a class="hover:text-surface transition-colors" href="#">Exclusive Estates</a></li>
+<li><a class="hover:text-surface transition-colors" href="#">Private Collection</a></li>
+<li><a class="hover:text-surface transition-colors" href="#">Market Insights</a></li>
+<li><a class="hover:text-surface transition-colors" href="#">Our Approach</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary mb-6">CONTACT</h4>
+<ul class="space-y-4 font-body-md text-on-surface-variant">
+<li>Vasant Vihar, New Delhi, India</li>
+<li>info@sellingpalms.com</li>
+<li>+91 98765 43210</li>
+<li><a class="inline-block mt-4 text-secondary border-b border-secondary pb-1" href="#">Get Directions</a></li>
+</ul>
+</div>
+</div>
+<div class="container mx-auto max-w-container-max mt-24 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-md text-[10px] text-on-surface-variant/40 tracking-widest uppercase">© 2024 SELLING PALMS REAL ESTATE. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-8 font-label-md text-[10px] text-on-surface-variant/40 tracking-widest uppercase">
+<a class="hover:text-surface" href="#">PRIVACY POLICY</a>
+<a class="hover:text-surface" href="#">TERMS OF SERVICE</a>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface border-t border-outline-variant/20 shadow-[0_-4px_20px_rgba(0,0,0,0.02)] flex justify-around items-center h-20 pb-safe px-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 pt-2 px-4" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-[10px] mt-1">HOME</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary border-t-2 border-secondary pt-2 px-4" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-md text-[10px] mt-1">SEARCH</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 pt-2 px-4" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-md text-[10px] mt-1">FAVORITES</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 pt-2 px-4" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-[10px] mt-1">PROFILE</span>
+</a>
+</nav>
+<script>
+        // Simple micro-interaction for property cards
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.querySelector('img').style.transform = 'scale(1.05)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.querySelector('img').style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>
